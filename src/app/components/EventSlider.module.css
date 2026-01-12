@@ -1,0 +1,91 @@
+.wrapper {
+  width: 100%;
+  max-width: 420px;
+  margin: auto;
+  font-family: sans-serif;
+}
+
+.slider {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  width: 100%;
+  background: #111;
+  border-radius: 20px;
+  overflow: hidden;
+  color: white;
+}
+
+.card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+.content {
+  padding: 14px;
+}
+
+.content h3 {
+  margin: 0 0 6px;
+}
+
+.location {
+  color: #aaa;
+  font-size: 14px;
+}
+
+.arrowLeft,
+.arrowRight {
+  position: absolute;
+  top: 45%;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  border: none;
+  font-size: 26px;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 50%;
+  z-index: 10;
+}
+
+.arrowLeft {
+  left: -10px;
+}
+.arrowRight {
+  right: -10px;
+}
+
+/* STACK BELOW */
+.stack {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+  justify-content: center;
+}
+
+.stackCard {
+  width: 70px;
+  height: 90px;
+  overflow: hidden;
+  border-radius: 12px;
+  opacity: 0.4;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.stackCard img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.stackCard.active {
+  opacity: 1;
+  transform: scale(1.05);
+  border: 2px solid #ff5c5c;
+}

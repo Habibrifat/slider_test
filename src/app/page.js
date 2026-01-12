@@ -1,4 +1,5 @@
 import CardSlider from "./components/CardSlider";
+import EventSlider from "./components/EventSlider";
 
 export default function Home() {
   return (
@@ -10,7 +11,8 @@ export default function Home() {
         justifyContent: "center",
       }}
     >
-      <CardSlider />
+      {/* <CardSlider /> */}
+      <EventSlider />
     </main>
   );
 }
